@@ -1,4 +1,4 @@
-# How to building the codeblocks app bundle.
+How to building the codeblocks app bundle.
 
 This worked for OS x 10.13 with Xcodex
 Download wxWidgets 3.1.x and unpack it. Open a terminal in the folder and type the following.
