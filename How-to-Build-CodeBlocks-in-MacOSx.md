@@ -3,10 +3,10 @@ How to building the codeblocks app bundle.
 This worked for OS x 10.13 with Xcodex
 Download wxWidgets 3.1.x and unpack it. Open a terminal in the folder and type the following.
 
-`mkdir mac-build`
-`cd mac-build`
-`./configure  --with-osx_cocoa --with-macosx-version-min=10.11 --enable-debug`
-`nice make`
+mkdir mac-buil`
+cd mac-build
+./configure  --with-osx_cocoa --with-macosx-version-min=10.11 --enable-debug
+nice make
 
 Quote
 `Configured wxWidgets 3.1.1 for `x86_64-apple-darwin17.5.0'`
